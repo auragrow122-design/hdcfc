@@ -1,0 +1,6 @@
+ASXAR community data sources (not affiliated with Supercell):
+- BrawlAPI: https://api.brawlapi.com
+- Brawlify CDN: https://cdn.brawlify.com
+- BSInfo CDN fallback used by the skin catalogue: https://cdn.bsinfox.com
+
+Metadata and artwork are loaded at runtime. The project does not bundle or redistribute the full copyrighted game artwork archive.
